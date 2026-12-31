@@ -2,6 +2,20 @@
 
 本文件记录 pnpm store 清理插件的版本变更。
 
+## 0.1.1 (2026-12-31)
+
+版本号递增的维护性发布，无功能变更（代码与 0.1.0 相同）。
+
+### 修正
+
+- README「从压缩包安装」的包文件名改为 `npm pack` 实际生成的 `local-dsh-pnpm-store-cleaner-0.1.1.tgz`（原写 `pnpm-store-cleaner-0.1.0.tgz`，与实际文件名不一致）。
+
+### 不变
+
+- 包名仍为 `@local/dsh-pnpm-store-cleaner`，仍为 `private: true`，许可证仍为 Apache-2.0。
+- `test/` 不进入 npm 打包内容（`files` 未包含 `test`），tarball 仍为 16 个文件。
+- 已知限制与 0.1.0 相同，见下一条 0.1.0 记录。
+
 ## 0.1.0 (2026-12-31)
 
 首个公开版本。

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "pnpm store cleaner",
+    "description": "Inspect orphan dependency files on the Plugins page under the pnpm store cleaner tab; filters are preview only and pruning acts on orphan files. A verified full snapshot is required before pruning, and failures restore only the store with verification. Windows desktop profile and pnpm 11 only."
+  }
+}

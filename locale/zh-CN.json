@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "pnpm store 清理",
+    "description": "在插件管理页的「pnpm store 清理」标签页查看孤立依赖清理列表；筛选仅作预览，实际清理以孤立文件为准。执行清理前必须生成并校验整次快照，失败时仅恢复 store 并校验。仅支持 Windows 桌面 profile 与 pnpm 11。"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-pnpm-store-cleaner
+      name: '@local/dsh-pnpm-store-cleaner'

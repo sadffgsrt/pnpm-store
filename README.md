@@ -2,7 +2,7 @@
 
 DeepSeek Harness（DSH）插件：**pnpm store 孤立依赖清理面板**。在插件管理页新增「pnpm store 清理」标签页，用于查看 pnpm store 中不再被引用的孤立依赖文件；执行清理前先生成整次快照并校验，清理失败或结果异常时可仅恢复 store。
 
-版本 0.1.1 · Apache-2.0 License
+版本 0.1.2 · Apache-2.0 License
 
 ## 功能
 
@@ -33,10 +33,10 @@ DeepSeek Harness（DSH）插件：**pnpm store 孤立依赖清理面板**。在�
 
 ### 从压缩包安装
 
-`npm pack` 生成的 `local-dsh-pnpm-store-cleaner-0.1.1.tgz` 解压后，按上面的「添加插件」选择解压出的目录。
+`npm pack` 生成的 `local-dsh-pnpm-store-cleaner-0.1.2.tgz` 解压后，按上面的「添加插件」选择解压出的目录。
 
-也可以直接下载 GitHub Release（v0.1.1）的附件 `local-dsh-pnpm-store-cleaner-0.1.1.tgz`：
-<https://github.com/sadffgsrt/pnpm-store/releases/download/v0.1.1/local-dsh-pnpm-store-cleaner-0.1.1.tgz>
+也可以直接下载 GitHub Release（v0.1.2）的附件 `local-dsh-pnpm-store-cleaner-0.1.2.tgz`：
+<https://github.com/sadffgsrt/pnpm-store/releases/download/v0.1.2/local-dsh-pnpm-store-cleaner-0.1.2.tgz>
 
 > 本插件没有运行时第三方依赖（仅使用 Node 内置模块与宿主提供的 React 等模块），无需 `npm install`。
 

@@ -2,12 +2,21 @@
 
 本文件记录 pnpm store 清理插件的版本变更。
 
-## 未发布：文档更新（2027-01-01）
+## 0.1.2 (2027-01-01)
+
+维护性重新打包：把 0.1.1 之后 main 上的文档与仓库资源更新纳入 tarball；无功能变更（代码与 0.1.1 相同）。保留 v0.1.1 的 tag 与 Release 附件不变。
+
+### 文档
 
 - README 新增「截图」一节（`assets/screenshot-1.png`、`assets/screenshot-2.png`，由根目录 `screenshots.json` 声明）。
-- README「从压缩包安装」补充 GitHub Release v0.1.1 附件下载链接。
+- README「从压缩包安装」补充 GitHub Release 附件下载链接（更新为 v0.1.2）。
 - README「目录结构」补齐 `assets/icon-180.png`、`screenshots.json`、`SECURITY.md`。
-- 仅文档改动，无代码变更，版本号仍为 0.1.1。
+- README / CHANGELOG 的 `--store-dir` 表述与 `lib/store-ops.js` 对齐（以 store 所在目录的父目录传入，并用 `pnpm store path` 核对）。
+
+### 打包
+
+- `package.json` 的 `files` 新增 `SECURITY.md`；tarball 由 16 个文件增至 20 个（新增 `assets/icon-180.png`、`assets/screenshot-1.png`、`assets/screenshot-2.png`、`SECURITY.md`）。
+- `test/` 仍不进入 npm 打包内容；包名仍为 `@local/dsh-pnpm-store-cleaner`，仍为 `private: true`，许可证仍为 Apache-2.0。
 
 ## 0.1.1 (2026-12-31)
 

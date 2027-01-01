@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-pnpm-store-cleaner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "DSH pnpm store 孤立依赖清理面板：筛选预览、整次快照、清理、仅 store 回退与导出",
@@ -38,7 +38,8 @@
     "cordis.patch.yml",
     "README.md",
     "LICENSE",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "SECURITY.md"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

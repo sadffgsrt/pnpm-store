@@ -2,6 +2,13 @@
 
 本文件记录 pnpm store 清理插件的版本变更。
 
+## 未发布：文档更新（2027-01-01）
+
+- README 新增「截图」一节（`assets/screenshot-1.png`、`assets/screenshot-2.png`，由根目录 `screenshots.json` 声明）。
+- README「从压缩包安装」补充 GitHub Release v0.1.1 附件下载链接。
+- README「目录结构」补齐 `assets/icon-180.png`、`screenshots.json`、`SECURITY.md`。
+- 仅文档改动，无代码变更，版本号仍为 0.1.1。
+
 ## 0.1.1 (2026-12-31)
 
 版本号递增的维护性发布，无功能变更（代码与 0.1.0 相同）。

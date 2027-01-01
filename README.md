@@ -15,6 +15,14 @@ DeepSeek Harness（DSH）插件：**pnpm store 孤立依赖清理面板**。在�
 - **仅恢复 store**：从快照恢复文件与 `index.db` 并做哈希校验；清理后的新变化若与快照冲突，默认拒绝覆盖（可勾选强制覆盖）。
 - **快照管理**：列出磁盘快照（名称、创建时间、文件数、实际占用），支持单条删除与删除全部，均带页内二次确认。
 
+## 截图
+
+![扫描结果与清理列表](assets/screenshot-1.png)
+
+![执行预览与清理结果](assets/screenshot-2.png)
+
+截图由本仓库根目录的 `screenshots.json` 声明（插件市场详情页使用，1–8 张相对路径图）。
+
 ## 安装
 
 ### 作为目录插件安装（推荐）
@@ -26,6 +34,9 @@ DeepSeek Harness（DSH）插件：**pnpm store 孤立依赖清理面板**。在�
 ### 从压缩包安装
 
 `npm pack` 生成的 `local-dsh-pnpm-store-cleaner-0.1.1.tgz` 解压后，按上面的「添加插件」选择解压出的目录。
+
+也可以直接下载 GitHub Release（v0.1.1）的附件 `local-dsh-pnpm-store-cleaner-0.1.1.tgz`：
+<https://github.com/sadffgsrt/pnpm-store/releases/download/v0.1.1/local-dsh-pnpm-store-cleaner-0.1.1.tgz>
 
 > 本插件没有运行时第三方依赖（仅使用 Node 内置模块与宿主提供的 React 等模块），无需 `npm install`。
 
@@ -87,7 +98,13 @@ dsh-pnpm-store-cleaner/
 │   ├── store-ops.js      快照、校验、prune、仅 store 回退、快照列表与删除
 │   └── client.js         Client 面板（plugins.tab）
 ├── locale/               中英文元数据（zh-CN.json、zh.json、en.json）
-├── assets/icon.svg       图标（36×36，透明背景）
+├── assets/
+│   ├── icon.svg          插件图标（36×36，透明背景）
+│   ├── icon-180.png      市场卡片图标位图（180×180，透明背景）
+│   ├── screenshot-1.png  截图：扫描结果与清理列表
+│   └── screenshot-2.png  截图：执行预览与清理结果
+├── screenshots.json      市场截图声明（相对路径，1–8 张）
+├── SECURITY.md           安全政策
 ├── test/sandbox-test.mjs 合成沙箱测试
 ├── CHANGELOG.md
 └── LICENSE

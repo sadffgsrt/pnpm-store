@@ -25,7 +25,19 @@ DeepSeek Harness（DSH）插件：**pnpm store 孤立依赖清理面板**。在�
 
 ## 安装
 
-### 作为目录插件安装（推荐）
+### 通过 npm 安装到 DSH profile（推荐）
+
+插件已发布到 npm registry（`@sadffgsrt/dsh-pnpm-store-cleaner`，最新版本见 [npmjs](https://www.npmjs.com/package/@sadffgsrt/dsh-pnpm-store-cleaner)）。用 DSH 自带的插件命令把它装进指定 profile：
+
+```bash
+dsh plugin --profile desktop add @sadffgsrt/dsh-pnpm-store-cleaner
+```
+
+`--profile` 换成你要安装的 profile 名（DSH 桌面版默认是 `desktop`）。命令等价于在该 profile 目录下执行 `pnpm add @sadffgsrt/dsh-pnpm-store-cleaner`，安装完成后重启 DSH 或刷新插件，即可在插件页看到「pnpm store 清理」标签页。
+
+> 安装包版本由 `engines` 约束：DSH 桌面版 `0.4.0-rc.1` 及以上、Node `^22.19.0 || >=24.0.0`。
+
+### 作为目录插件安装
 
 1. 在 DSH 中打开 **插件** 页。
 2. 点击右上角 **添加插件**，选择本地目录（即本仓库根目录 `dsh-pnpm-store-cleaner/` 或克隆后的目录）。

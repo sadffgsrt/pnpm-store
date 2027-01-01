@@ -2,6 +2,17 @@
 
 本文件记录 pnpm store 清理插件的版本变更。
 
+## 0.1.3 (2027-01-01)
+
+修复包内命名不一致：npm 已以 `@sadffgsrt/dsh-pnpm-store-cleaner` 发布 0.1.2，但包内 `cordis.patch.yml` 的 `name` 与 `lib/client.js` 的 `id` 仍指向旧名 `@local/dsh-pnpm-store-cleaner`。本版将三处名称统一为 `@sadffgsrt/dsh-pnpm-store-cleaner`；无功能变更。0.1.2 已发布不可覆盖，故以 0.1.3 重新发布。
+
+### 修正
+
+- `cordis.patch.yml` 的 `name` 由 `@local/dsh-pnpm-store-cleaner` 改为 `@sadffgsrt/dsh-pnpm-store-cleaner`。
+- `lib/client.js` 的模块 `id` 由 `@local/dsh-pnpm-store-cleaner` 改为 `@sadffgsrt/dsh-pnpm-store-cleaner`。
+- 两份源码的 `package.json` 统一为 `@sadffgsrt/dsh-pnpm-store-cleaner@0.1.3`（`private: false`）。
+- README 版本行、压缩包文件名与 GitHub Release 链接更新为 0.1.3。
+
 ## 0.1.2 (2027-01-01)
 
 维护性重新打包：把 0.1.1 之后 main 上的文档与仓库资源更新纳入 tarball；无功能变更（代码与 0.1.1 相同）。保留 v0.1.1 的 tag 与 Release 附件不变。
